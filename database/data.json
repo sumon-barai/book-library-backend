@@ -1,0 +1,20 @@
+[
+  {
+    "_id": 1,
+    "book_name": "accounting",
+    "author_name": "sumon barai",
+    "price": 550
+  },
+  {
+    "_id": 3,
+    "book_name": "management 2",
+    "author_name": "ragib",
+    "price": 1200
+  },
+  {
+    "_id": 4,
+    "book_name": "accounting 2",
+    "author_name": "saadssss",
+    "price": 800
+  }
+]
